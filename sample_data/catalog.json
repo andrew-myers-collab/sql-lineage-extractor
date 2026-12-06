@@ -1,0 +1,30 @@
+{
+  "tables": {
+    "ref.regions": [
+      "region_code",
+      "region_name"
+    ],
+    "sales.customers": [
+      "customer_id",
+      "name",
+      "email",
+      "phone",
+      "region"
+    ],
+    "sales.order_lines": [
+      "order_id",
+      "line_no",
+      "sku",
+      "qty",
+      "unit_price"
+    ],
+    "sales.orders": [
+      "order_id",
+      "customer_id",
+      "order_date",
+      "amount",
+      "region",
+      "status"
+    ]
+  }
+}
