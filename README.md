@@ -1,5 +1,7 @@
 # sql-lineage-extractor
 
+[![ci](https://github.com/andrew-myers-collab/sql-lineage-extractor/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/sql-lineage-extractor/actions/workflows/ci.yml)
+
 ## Problem
 
 Before you rename or change a table column, you must know which views and report columns use it. Views that stack on other views hide this. `vlineage` parses SQL view definitions in a documented subset, builds column-level lineage, writes the graph as JSON or Mermaid, and lists every downstream column that a changed column affects. It uses the Python standard library only and never connects to a database.
